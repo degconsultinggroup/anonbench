@@ -1,0 +1,17 @@
+{
+  "type": "charge.refunded",
+  "created": "2027-01-09T15:22:04Z",
+  "data": {
+    "charge": "ch_3LAIOQlkJeE73LvfT9JPCd",
+    "customer": "cus_at2qDBh5pRgint",
+    "amount_refunded": "$64.00",
+    "billing_details": {
+      "name": "Priyanka Cavanaugh",
+      "email": "priyanka.cavanaugh@me.example",
+      "phone": "+18285550156",
+      "address": "1547 Pemberly Ct, Flagstaff, AZ 86006"
+    },
+    "card": {"brand": "visa", "last4": "7216", "exp": "08/30"},
+    "metadata": {"order": "#85855", "store": "pebblecreek.example", "reason": "requested_by_customer"}
+  }
+}

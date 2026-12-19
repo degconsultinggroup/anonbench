@@ -1,0 +1,17 @@
+{
+  "type": "charge.refunded",
+  "created": "2027-01-09T15:22:04Z",
+  "data": {
+    "charge": "ch_3eiQax88SjXTmy95LpJ690",
+    "customer": "cus_yGiK3v4NHYi6Vc",
+    "amount_refunded": "$64.00",
+    "billing_details": {
+      "name": "Malachi Cavanaugh",
+      "email": "malachi.cavanaugh@inbox.example",
+      "phone": "+19375550165",
+      "address": "973 Calloway Ave, Bend, OR 97759"
+    },
+    "card": {"brand": "visa", "last4": "0817", "exp": "10/29"},
+    "metadata": {"order": "#54431", "store": "pebblecreek.example", "reason": "requested_by_customer"}
+  }
+}

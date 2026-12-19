@@ -1,0 +1,14 @@
+Ticket #66351 | Wrong shipping address on #42610
+Status: Open | Priority: Normal | Channel: Email
+Requester: Darius Zielinski <darius.zielinski@post.example>
+
+---- Darius Zielinski | Jan 6, 2027 8:02 AM ----
+Hi, I just moved and checkout used my old address (4054 Weaver's Ct, Durham, NC 27796). Can you send order #42610 to my new place instead? The new one is 4054 Weaver's Ct Fl 2, Durham, NC 27796.
+
+Thanks, Darius
+
+---- Ezekiel Zuckerman (internal note) | Jan 6, 2027 9:15 AM ----
+Label not printed yet. Updated the address in Shopify. Lorenzo, please hold the pick for #42610 until the new label prints. Customer record cus_tDqpL1INKIv89Q.
+
+---- Ezekiel Zuckerman | Jan 6, 2027 9:18 AM ----
+Hi Darius, all set. Your Waffle Throw in Moss will ship to the new address tomorrow. Tracking will come from care@pebblecreek.example.
